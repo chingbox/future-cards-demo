@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="抽出驅動力、場景與角色，用一個意想不到的組合，開啟你的 2040 設計挑戰。">
+  <title>未來情境抽卡機 — 把想像帶到 2040</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="spark" viewBox="0 0 24 24"><path d="m12 3 2.6 6.4L21 12l-6.4 2.6L12 21l-2.6-6.4L3 12l6.4-2.6Z"/></symbol>
+    <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="unlock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 7.5-2m-3.5 10v2"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+  </svg>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#main" aria-label="未來情境抽卡機，前往主要內容"><span class="brand-mark"><svg><use href="#spark"/></svg></span><span>未來練習室<span class="brand-caption">FUTURE PRACTICE</span></span></a>
+      <div class="header-actions"><a class="favorites-link" href="#favorites">我的收藏 <span id="favorite-count">0</span></a><button id="theme-toggle" class="icon-button" type="button" aria-label="切換深色模式" aria-pressed="false"><svg aria-hidden="true"><use href="#moon"/></svg></button></div>
+    </header>
+    <main id="main">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span></span> A SMALL EXPERIMENT IN POSSIBLE FUTURES</p>
+        <h1 id="page-title">未來情境<span>抽卡機<svg aria-hidden="true"><use href="#spark"/></svg></span></h1>
+        <p class="intro-description">如果未來換一種模樣，設計會有什麼可能？<br>抽出三張卡，讓一個意想不到的組合，成為你的下一個靈感。</p>
+        <div class="intro-meta"><span>2040 年</span><span>3 種視角</span><span>512 種可能</span></div>
+      </section>
+      <section class="playground" aria-labelledby="cards-title">
+        <div class="section-heading"><h2 id="cards-title">你的未來，由這裡展開</h2><p>喜歡某張卡？鎖定它，再探索其他可能。</p></div>
+        <div class="cards-grid">
+          <article class="deck deck-driver" data-deck="driver">
+            <div class="deck-heading"><h3><span class="category-dot"></span>驅動力</h3><span>是什麼改變了世界？</span></div>
+            <div class="card-stage"><div class="card-inner">
+              <div class="card-face card-back"><span class="card-label">DRIVING FORCE</span><div class="card-art orbit-art" aria-hidden="true"><i></i><i></i><i></i><b></b></div><div class="card-bottom"><span>改變，正在發生</span><span>2040</span></div></div>
+              <div class="card-face card-front" aria-hidden="true"><span class="card-label">DRIVING FORCE</span><svg class="front-spark" aria-hidden="true"><use href="#spark"/></svg><p class="card-value"></p><div class="card-bottom"><span>未來的推進器</span><span>2040</span></div></div>
+            </div></div>
+            <button class="lock-button" type="button" disabled aria-pressed="false" aria-label="鎖定驅動力"><svg aria-hidden="true"><use href="#unlock"/></svg><span>鎖定這張卡</span></button>
+          </article>
+          <article class="deck deck-scene" data-deck="scene">
+            <div class="deck-heading"><h3><span class="category-dot"></span>場景</h3><span>故事在哪裡發生？</span></div>
+            <div class="card-stage"><div class="card-inner">
+              <div class="card-face card-back"><span class="card-label">EVERYDAY SCENE</span><div class="card-art portal-art" aria-hidden="true"><i></i><i></i><i></i><b></b></div><div class="card-bottom"><span>重新想像日常</span><span>2040</span></div></div>
+              <div class="card-face card-front" aria-hidden="true"><span class="card-label">EVERYDAY SCENE</span><svg class="front-spark" aria-hidden="true"><use href="#spark"/></svg><p class="card-value"></p><div class="card-bottom"><span>可能發生的地方</span><span>2040</span></div></div>
+            </div></div>
+            <button class="lock-button" type="button" disabled aria-pressed="false" aria-label="鎖定場景"><svg aria-hidden="true"><use href="#unlock"/></svg><span>鎖定這張卡</span></button>
+          </article>
+          <article class="deck deck-role" data-deck="role">
+            <div class="deck-heading"><h3><span class="category-dot"></span>角色</h3><span>這次，為誰而設計？</span></div>
+            <div class="card-stage"><div class="card-inner">
+              <div class="card-face card-back"><span class="card-label">HUMAN PERSPECTIVE</span><div class="card-art human-art" aria-hidden="true"><i></i><i></i><b></b></div><div class="card-bottom"><span>從一個人出發</span><span>2040</span></div></div>
+              <div class="card-face card-front" aria-hidden="true"><span class="card-label">HUMAN PERSPECTIVE</span><svg class="front-spark" aria-hidden="true"><use href="#spark"/></svg><p class="card-value"></p><div class="card-bottom"><span>設計的起點</span><span>2040</span></div></div>
+            </div></div>
+            <button class="lock-button" type="button" disabled aria-pressed="false" aria-label="鎖定角色"><svg aria-hidden="true"><use href="#unlock"/></svg><span>鎖定這張卡</span></button>
+          </article>
+        </div>
+        <div class="draw-area"><button id="draw-button" class="button button-primary" type="button"><svg aria-hidden="true"><use href="#spark"/></svg><span>抽卡，遇見一種未來</span></button><p id="draw-hint">不需要標準答案，只需要一點好奇心。</p></div>
+      </section>
+      <section class="challenge-panel" aria-labelledby="challenge-title">
+        <div class="challenge-label"><span class="eyebrow">YOUR DESIGN CHALLENGE</span><h2 id="challenge-title">這次的設計挑戰</h2></div>
+        <p id="challenge-text" class="challenge-text" aria-live="polite" aria-atomic="true">未來還未揭曉。<span class="empty-subline">按下抽卡，看看你會遇見什麼樣的 2040。</span></p>
+        <div class="challenge-actions"><button id="save-button" class="button button-secondary" type="button" disabled><svg aria-hidden="true"><use href="#bookmark"/></svg><span>收藏挑戰</span></button><button id="copy-button" class="button button-quiet" type="button" disabled><svg aria-hidden="true"><use href="#copy"/></svg><span>複製文字</span></button></div>
+      </section>
+      <section id="favorites" class="favorites-section" aria-labelledby="favorites-title">
+        <div class="section-heading"><h2 id="favorites-title">留住那些好點子 <span id="list-count" class="count-badge">0</span></h2><p>收藏保存在這個瀏覽器，隨時回來接著想。</p></div>
+        <div id="favorites-empty" class="favorites-empty"><svg aria-hidden="true"><use href="#bookmark"/></svg><p>靈感先留個位置。</p><span>遇到喜歡的挑戰，按下收藏，就會出現在這裡。</span></div>
+        <ul id="favorites-list" class="favorites-list"></ul>
+      </section>
+    </main>
+    <footer><span>未來不是預測出來的，是一起想像出來的。</span><span>MADE FOR YOUR NEXT WHAT IF.</span></footer>
+  </div>
+  <p id="status-message" class="toast" role="status" aria-live="polite" aria-atomic="true"></p>
+  <dialog id="copy-dialog" aria-labelledby="copy-dialog-title"><h2 id="copy-dialog-title">複製你的挑戰</h2><p>瀏覽器無法自動複製，請選取以下文字並複製。</p><textarea id="manual-copy" readonly aria-label="挑戰全文"></textarea><button id="close-dialog" class="button button-primary" type="button">完成</button></dialog>
+  <noscript><p class="noscript">請啟用 JavaScript，開始抽卡與收藏挑戰。</p></noscript>
+</body>
+</html>
